@@ -5,7 +5,7 @@
 // This is a placeholder for SDL renderer implementation
 // #include <SDL2/SDL.h>
 
-namespace AllInOne {
+namespace One {
 namespace Backends {
 
 class SDLRenderer : public Core::IRenderer {
@@ -52,4 +52,4 @@ public:
 };
 
 } // namespace Backends
-} // namespace AllInOne
+} // namespace One

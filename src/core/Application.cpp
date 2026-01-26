@@ -1,7 +1,7 @@
 #include "../../include/core/Application.hpp"
 #include "../../include/utils/Logger.hpp"
 
-namespace AllInOne {
+namespace One {
 namespace Core {
 
 Application& Application::getInstance() {
@@ -44,4 +44,4 @@ void Application::shutdown() {
 }
 
 } // namespace Core
-} // namespace AllInOne
+} // namespace One

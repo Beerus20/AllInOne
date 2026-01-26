@@ -4,7 +4,7 @@
 
 // This is a placeholder for MinilibX renderer implementation
 
-namespace AllInOne {
+namespace One {
 namespace Backends {
 
 class MinilibXRenderer : public Core::IRenderer {
@@ -51,4 +51,4 @@ public:
 };
 
 } // namespace Backends
-} // namespace AllInOne
+} // namespace One

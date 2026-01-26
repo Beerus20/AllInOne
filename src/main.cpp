@@ -3,11 +3,11 @@
 #include "../include/utils/Logger.hpp"
 
 int main(int argc, char* argv[]) {
-    using namespace AllInOne;
+    using namespace One;
 
     // Initialize logger
     Utils::Logger::getInstance().setLogLevel(Utils::LogLevel::Info);
-    LOG_INFO("Starting AllInOne Application...");
+    LOG_INFO("Starting One Application...");
 
     // Load configuration
     Core::Config config;

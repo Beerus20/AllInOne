@@ -3,7 +3,7 @@
 #include <string>
 #include <map>
 
-namespace AllInOne {
+namespace One {
 namespace Core {
 
 /**
@@ -30,4 +30,4 @@ private:
 };
 
 } // namespace Core
-} // namespace AllInOne
+} // namespace One

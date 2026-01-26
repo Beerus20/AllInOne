@@ -1,6 +1,6 @@
 include files.mk
 
-NAME			= allinone
+NAME			= One
 CXX				= c++
 CXXFLAGS		= -Wall -Wextra -Werror
 

@@ -1,13 +1,13 @@
 #include "TerminalPlugin.hpp"
 #include "../../include/utils/Logger.hpp"
 
-namespace AllInOne {
+namespace One {
 namespace Plugins {
 
 TerminalPlugin::TerminalPlugin()
     : m_name("Terminal"),
       m_version("1.0.0"),
-      m_author("AllInOne Team"),
+      m_author("One Team"),
       m_context(nullptr) {
 }
 
@@ -51,11 +51,11 @@ void TerminalPlugin::onUpdate(float deltaTime) {
 }
 
 } // namespace Plugins
-} // namespace AllInOne
+} // namespace One
 
 // Plugin export function
 extern "C" {
-    AllInOne::Plugins::IPlugin* createPlugin() {
-        return new AllInOne::Plugins::TerminalPlugin();
+    One::Plugins::IPlugin* createPlugin() {
+        return new One::Plugins::TerminalPlugin();
     }
 }

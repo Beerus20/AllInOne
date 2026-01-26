@@ -4,7 +4,7 @@
 #include "../utils/Color.hpp"
 #include "../utils/Rect.hpp"
 
-namespace AllInOne {
+namespace One {
 namespace Core {
 
 /**
@@ -30,4 +30,4 @@ public:
 };
 
 } // namespace Core
-} // namespace AllInOne
+} // namespace One

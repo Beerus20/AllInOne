@@ -4,7 +4,7 @@
 #include "../utils/Color.hpp"
 #include <string>
 
-namespace AllInOne {
+namespace One {
 namespace UI {
 
 /**
@@ -47,4 +47,4 @@ private:
 };
 
 } // namespace UI
-} // namespace AllInOne
+} // namespace One

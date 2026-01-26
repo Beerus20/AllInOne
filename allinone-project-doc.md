@@ -1,8 +1,8 @@
-# AllInOne - Documentation Complète du Projet
+# One - Documentation Complète du Projet
 
 ## 📋 Vue d'ensemble
 
-**AllInOne** est un moteur de rendu graphique extensible et multi-backend développé en C++. Le projet permet de créer des applications graphiques avec un système de plugins, supportant plusieurs backends de rendu (SDL, OpenGL, MinilibX, Vulkan).
+**One** est un moteur de rendu graphique extensible et multi-backend développé en C++. Le projet permet de créer des applications graphiques avec un système de plugins, supportant plusieurs backends de rendu (SDL, OpenGL, MinilibX, Vulkan).
 
 ### Objectifs principaux
 - Créer une abstraction unifiée pour différents backends graphiques
@@ -81,7 +81,7 @@ public:
 
 ### 2. Plugin System
 
-Le système de plugins permet d'étendre AllInOne sans modifier le core.
+Le système de plugins permet d'étendre One sans modifier le core.
 
 **Architecture des plugins :**
 
@@ -268,7 +268,7 @@ public:
 ## 📂 Structure du Projet
 
 ```
-AllInOne/
+One/
 ├── CMakeLists.txt
 ├── README.md
 ├── LICENSE
@@ -468,7 +468,7 @@ Ce projet est sous licence **MIT** - voir le fichier [LICENSE](LICENSE) pour plu
 
 ## 🎓 Pour École 42
 
-AllInOne peut être utilisé comme base pour plusieurs projets 42 :
+One peut être utilisé comme base pour plusieurs projets 42 :
 - **so_long** : Utiliser MinilibXRenderer
 - **cub3d** / **miniRT** : Raycasting avec OpenGLRenderer
 - **scop** : Visualiseur 3D avec OpenGLRenderer

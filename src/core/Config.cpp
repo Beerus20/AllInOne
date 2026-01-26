@@ -2,14 +2,14 @@
 #include <fstream>
 #include <sstream>
 
-namespace AllInOne {
+namespace One {
 namespace Core {
 
 Config::Config() {
     // Default configuration
     m_settings["window.width"] = "1280";
     m_settings["window.height"] = "720";
-    m_settings["window.title"] = "AllInOne Application";
+    m_settings["window.title"] = "One Application";
     m_settings["renderer"] = "SDL";
 }
 
@@ -84,4 +84,4 @@ void Config::set(const std::string& key, const std::string& value) {
 }
 
 } // namespace Core
-} // namespace AllInOne
+} // namespace One

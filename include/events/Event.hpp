@@ -3,7 +3,7 @@
 #include <string>
 #include <any>
 
-namespace AllInOne {
+namespace One {
 namespace Events {
 
 /**
@@ -83,4 +83,4 @@ T Event::getData(const std::string& key, const T& defaultValue) const {
 }
 
 } // namespace Events
-} // namespace AllInOne
+} // namespace One

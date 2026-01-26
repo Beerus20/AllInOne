@@ -1,7 +1,7 @@
 #include "../../include/ui/UISystem.hpp"
 #include "../../include/utils/Logger.hpp"
 
-namespace AllInOne {
+namespace One {
 namespace UI {
 
 UISystem::UISystem() {
@@ -63,4 +63,4 @@ IWidget* UISystem::getWidgetAt(float x, float y) {
 }
 
 } // namespace UI
-} // namespace AllInOne
+} // namespace One

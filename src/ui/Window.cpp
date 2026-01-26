@@ -1,6 +1,6 @@
 #include "../../include/ui/Window.hpp"
 
-namespace AllInOne {
+namespace One {
 namespace UI {
 
 Window::Window(const std::string& title, float x, float y, float width, float height)
@@ -62,4 +62,4 @@ void Window::addChild(std::unique_ptr<IWidget> widget) {
 }
 
 } // namespace UI
-} // namespace AllInOne
+} // namespace One

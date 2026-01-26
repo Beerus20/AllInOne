@@ -1,7 +1,7 @@
 #include "../../include/plugins/PluginManager.hpp"
 #include "../../include/utils/Logger.hpp"
 
-namespace AllInOne {
+namespace One {
 namespace Plugins {
 
 PluginManager::PluginManager() {
@@ -60,4 +60,4 @@ void PluginManager::setPluginContext(PluginContext* context) {
 }
 
 } // namespace Plugins
-} // namespace AllInOne
+} // namespace One

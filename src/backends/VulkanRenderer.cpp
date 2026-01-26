@@ -4,7 +4,7 @@
 
 // This is a placeholder for Vulkan renderer implementation
 
-namespace AllInOne {
+namespace One {
 namespace Backends {
 
 class VulkanRenderer : public Core::IRenderer {
@@ -51,4 +51,4 @@ public:
 };
 
 } // namespace Backends
-} // namespace AllInOne
+} // namespace One

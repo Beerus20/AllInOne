@@ -1,6 +1,6 @@
 #include "../../include/ui/Button.hpp"
 
-namespace AllInOne {
+namespace One {
 namespace UI {
 
 Button::Button(const std::string& label, float x, float y, float width, float height)
@@ -54,4 +54,4 @@ Utils::Rect Button::getBounds() const {
 }
 
 } // namespace UI
-} // namespace AllInOne
+} // namespace One
