@@ -1,5 +1,6 @@
 #include "../../include/events/EventManager.hpp"
 #include "../../include/utils/Logger.hpp"
+#include <algorithm>
 
 namespace One {
 namespace Events {

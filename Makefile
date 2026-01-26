@@ -27,7 +27,7 @@ CYAN		= \033[36m
 #                                   PROJECT                                    #
 # ============================================================================ #
 
-NAME		= allinone
+NAME		= One
 CXX			= c++
 CXXFLAGS	= -Wall -Wextra -Werror -std=c++17
 INCLUDES	= -I./include

@@ -37,6 +37,7 @@ bool SDLRenderer::initialize() {
     if (m_renderer == nullptr)
         return (LOG_ERROR("SDL renderer creation failed: " + std::string(SDL_GetError())), false);
     LOG_INFO("SDL Renderer initialized successfully");
+    SDL_Delay(1000); // Simulate some initialization delay
     return (true);
 }
 
