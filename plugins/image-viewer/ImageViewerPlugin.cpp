@@ -27,6 +27,7 @@ const std::string& ImageViewerPlugin::getAuthor() const {
 }
 
 bool ImageViewerPlugin::onLoad(PluginContext& context) {
+    (void)context;
     LOG_INFO("Loading Image Viewer Plugin...");
     m_context = &context;
     
@@ -46,6 +47,7 @@ void ImageViewerPlugin::onUnload() {
 }
 
 void ImageViewerPlugin::onUpdate(float deltaTime) {
+    (void)deltaTime;
     // TODO: Update image viewer state
 }
 

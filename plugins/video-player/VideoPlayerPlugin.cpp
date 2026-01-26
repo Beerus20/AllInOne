@@ -27,6 +27,7 @@ const std::string& VideoPlayerPlugin::getAuthor() const {
 }
 
 bool VideoPlayerPlugin::onLoad(PluginContext& context) {
+    (void)context;
     LOG_INFO("Loading Video Player Plugin...");
     m_context = &context;
     
@@ -46,6 +47,7 @@ void VideoPlayerPlugin::onUnload() {
 }
 
 void VideoPlayerPlugin::onUpdate(float deltaTime) {
+    (void)deltaTime;
     // TODO: Update video playback
 }
 

@@ -27,6 +27,7 @@ const std::string& TerminalPlugin::getAuthor() const {
 }
 
 bool TerminalPlugin::onLoad(PluginContext& context) {
+    (void)context;
     LOG_INFO("Loading Terminal Plugin...");
     m_context = &context;
     
@@ -46,6 +47,7 @@ void TerminalPlugin::onUnload() {
 }
 
 void TerminalPlugin::onUpdate(float deltaTime) {
+    (void)deltaTime;
     // TODO: Update terminal state
     // TODO: Process input/output
 }

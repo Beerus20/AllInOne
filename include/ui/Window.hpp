@@ -1,8 +1,10 @@
 #pragma once
 
-#include "IWidget.hpp"
-#include "../utils/Color.hpp"
-#include <string>
+# include "IWidget.hpp"
+# include "../utils/Color.hpp"
+# include <string>
+# include <memory>
+# include <vector>
 
 namespace One {
 namespace UI {
