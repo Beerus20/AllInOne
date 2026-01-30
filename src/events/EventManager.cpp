@@ -11,6 +11,8 @@ EventManager::EventManager() {
 
 EventManager::~EventManager() {
     m_listeners.clear();
+	m_eventQueue.clear();
+	LOG_INFO("Event Manager destroyed");
 }
 
 void EventManager::subscribe(EventType type, IListener* listener) {
@@ -36,7 +38,8 @@ void EventManager::unsubscribeAll(IListener* listener) {
 
 void EventManager::emit(const Event& event) {
     auto it = m_listeners.find(event.getType());
-    if (it != m_listeners.end()) {
+
+	if (it != m_listeners.end()) {
         for (auto* listener : it->second) {
             listener->onEvent(event);
             if (event.isHandled()) {
@@ -54,7 +57,7 @@ void EventManager::processQueue() {
     for (const auto& event : m_eventQueue) {
         emit(event);
     }
-    m_eventQueue.clear();
+    //m_eventQueue.clear();
 }
 
 } // namespace Events

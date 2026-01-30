@@ -16,7 +16,7 @@ namespace Core {
  * @brief Main application class (Singleton)
  * Manages the entire application lifecycle
  */
-class Application {
+class Application : private Events::IListener {
 public:
 	static Application& getInstance();
 
@@ -41,6 +41,8 @@ private:
 	std::unique_ptr<Events::EventManager>		m_eventManager;
 	std::unique_ptr<Resources::ResourceManager>	m_resourceManager;
 	std::unique_ptr<UI::UISystem>				m_uiSystem;
+
+    virtual void onEvent(const Events::Event &event) override;
 
 	bool m_running = false;
 };

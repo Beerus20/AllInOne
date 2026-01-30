@@ -1,5 +1,6 @@
 #include "../../include/backends/SDLRenderer.hpp"
 #include "../../include/utils/Logger.hpp"
+#include "../../include/events/EventStore.hpp"
 #include <SDL2/SDL.h>
 #include <SDL2/SDL_timer.h>
 
@@ -13,7 +14,9 @@ namespace Backends {
 SDLRenderer::SDLRenderer()
     : m_window(nullptr)
     , m_renderer(nullptr)
-    , m_name("SDL") {
+    , m_event()
+    , m_name("SDL")
+{
 }
 
 SDLRenderer::~SDLRenderer() {
@@ -37,7 +40,7 @@ bool SDLRenderer::initialize() {
     if (m_renderer == nullptr)
         return (LOG_ERROR("SDL renderer creation failed: " + std::string(SDL_GetError())), false);
     LOG_INFO("SDL Renderer initialized successfully");
-    SDL_Delay(1000); // Simulate some initialization delay
+    //SDL_Delay(1000); // Simulate some initialization delay
     return (true);
 }
 
@@ -90,7 +93,23 @@ void SDLRenderer::drawText(const std::string& text, const Utils::Vec2& position,
 }
 
 const std::string& SDLRenderer::getName() const {
-    return m_name;
+    return (m_name);
+}
+
+const Events::Event &SDLRenderer::pollEvent()
+{
+	if (SDL_PollEvent(&m_event))
+	{
+		switch (m_event.type)
+		{
+			case SDL_QUIT:
+				return (Events::Store::get(Events::EventType::WindowClose));
+			// Handle other SDL events and convert to One::Events::Event
+			default:
+				break;
+		}
+	}
+	return (Events::Store::get(Events::EventType::None));
 }
 
 } // namespace Backends

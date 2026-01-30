@@ -45,8 +45,21 @@ enum class EventType {
  */
 class Event {
 public:
+	Event() : m_type(EventType::None), m_handled(false) {}
 	Event(EventType type) : m_type(type), m_handled(false) {}
+	Event(const Event &other) : m_type(other.m_type), m_handled(other.m_handled), m_data(other.m_data) {}
 	virtual ~Event() = default;
+
+	Event		&operator=(const Event &other)
+	{
+		if (this != &other)
+		{
+			m_type = other.m_type;
+			m_handled = other.m_handled;
+			m_data = other.m_data;
+		}
+		return (*this);
+	}
 
 	EventType	getType() const { return m_type; }
 	bool		isHandled() const { return m_handled; }

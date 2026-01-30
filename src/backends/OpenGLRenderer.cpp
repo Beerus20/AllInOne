@@ -1,5 +1,6 @@
 #include "../../include/backends/OpenGLRenderer.hpp"
 #include "../../include/utils/Logger.hpp"
+#include "../../include/events/EventStore.hpp"
 
 // This is a placeholder for OpenGL renderer implementation
 // Uncomment when OpenGL is available:
@@ -91,6 +92,12 @@ void OpenGLRenderer::drawText(const std::string& text, const Utils::Vec2& positi
 
 const std::string& OpenGLRenderer::getName() const {
     return m_name;
+}
+
+const Events::Event& OpenGLRenderer::pollEvent() {
+    // TODO: Poll events from GLFW
+    // glfwPollEvents();
+    return Events::Store::get(Events::EventType::None);
 }
 
 bool OpenGLRenderer::initializeGLContext() {

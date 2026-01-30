@@ -4,6 +4,8 @@
 # include "../utils/Vec2.hpp"
 # include "../utils/Color.hpp"
 # include "../utils/Rect.hpp"
+# include "../events/Event.hpp"
+# include <SDL2/SDL_events.h>
 # include <string>
 
 // Forward declarations for SDL types to avoid including SDL headers
@@ -33,6 +35,7 @@ class SDLRenderer : public Core::IRenderer
 		void beginFrame() override;
 		void endFrame() override;
 		void clear(const Utils::Color& color) override;
+		const Events::Event &pollEvent();
 
 		// Drawing operations
 		void drawRect(const Utils::Rect& rect, const Utils::Color& color) override;
@@ -45,6 +48,7 @@ class SDLRenderer : public Core::IRenderer
 	private:
 		SDL_Window*		m_window;
 		SDL_Renderer*	m_renderer;
+		SDL_Event		m_event;
 	    std::string		m_name;
 };
 

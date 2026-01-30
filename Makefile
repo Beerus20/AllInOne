@@ -71,7 +71,8 @@ DATA_SRC	= $(SRC_DIR)/data/Data.cpp \
 			  $(SRC_DIR)/data/Data.method.cpp
 
 # Event sources
-EVENT_SRC	= $(SRC_DIR)/events/EventManager.cpp
+EVENT_SRC	= $(SRC_DIR)/events/EventManager.cpp \
+			  $(SRC_DIR)/events/EventStore.cpp
 
 # Plugin sources
 PLUGIN_SRC	= $(SRC_DIR)/plugins/PluginManager.cpp

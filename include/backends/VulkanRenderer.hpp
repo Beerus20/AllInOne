@@ -47,6 +47,7 @@ public:
     void beginFrame() override;
     void endFrame() override;
     void clear(const Utils::Color& color) override;
+	const Events::Event &pollEvent() override;
 
     // Drawing operations
     void drawRect(const Utils::Rect& rect, const Utils::Color& color) override;

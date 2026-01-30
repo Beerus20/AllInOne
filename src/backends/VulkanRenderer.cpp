@@ -1,5 +1,6 @@
 #include "../../include/backends/VulkanRenderer.hpp"
 #include "../../include/utils/Logger.hpp"
+#include "../../include/events/EventStore.hpp"
 
 // This is a placeholder for Vulkan renderer implementation
 // Uncomment when Vulkan is available:
@@ -115,6 +116,11 @@ void VulkanRenderer::drawText(const std::string& text, const Utils::Vec2& positi
 
 const std::string& VulkanRenderer::getName() const {
     return m_name;
+}
+
+const Events::Event& VulkanRenderer::pollEvent() {
+    // TODO: Poll events from window system (GLFW or similar)
+    return Events::Store::get(Events::EventType::None);
 }
 
 bool VulkanRenderer::createInstance() {

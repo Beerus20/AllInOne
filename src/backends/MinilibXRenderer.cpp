@@ -1,5 +1,6 @@
 #include "../../include/backends/MinilibXRenderer.hpp"
 #include "../../include/utils/Logger.hpp"
+#include "../../include/events/EventStore.hpp"
 
 // This is a placeholder for MinilibX renderer implementation
 // Uncomment when MinilibX is available:
@@ -111,6 +112,12 @@ void MinilibXRenderer::drawText(const std::string& text, const Utils::Vec2& posi
 
 const std::string& MinilibXRenderer::getName() const {
     return m_name;
+}
+
+const Events::Event& MinilibXRenderer::pollEvent() {
+    // TODO: Poll events from MinilibX
+    // MinilibX uses a different event model with hooks
+    return Events::Store::get(Events::EventType::None);
 }
 
 void MinilibXRenderer::putPixel(int x, int y, const Utils::Color& color) {

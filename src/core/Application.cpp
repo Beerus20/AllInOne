@@ -22,8 +22,10 @@ bool Application::initialize(const Config& config) {
     // TODO: Initialize UI system
 
 	m_renderer->initialize();
+	m_eventManager = std::make_unique<Events::EventManager>();
+	m_eventManager->subscribe(Events::EventType::WindowClose, this);
     LOG_INFO("Application initialized successfully");
-    return true;
+    return (true);
 }
 
 void Application::run() {
@@ -32,10 +34,18 @@ void Application::run() {
 
     while (m_running) {
         // TODO: Handle events
+		m_eventManager->processQueue();
         // TODO: Update plugins
         // TODO: Update UI
         // TODO: Render
+		m_eventManager->queueEvent(m_renderer->pollEvent());
     }
+}
+
+void	Application::onEvent(const Events::Event &event)
+{
+	if (event.getType() == Events::EventType::WindowClose)
+		m_running = false;
 }
 
 void Application::shutdown() {
